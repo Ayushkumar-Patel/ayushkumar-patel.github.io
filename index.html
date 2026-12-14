@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ayush Patel | Cybersecurity Portfolio</title>
+<meta name="claude:search" content="A dark, terminal-styled personal cybersecurity portfolio. Visitors browse hands-on lab projects (SIEM home lab, network configuration, SQL injection, vulnerability management, AWS cloud hardening), a toolkit list with icons, certifications and a contact section. Also known as a security analyst portfolio or resume site.">
 <meta name="description" content="Ayush Patel — Security+ certified, based in Winnipeg. SOC home labs in SIEM monitoring, threat detection and network security.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -155,6 +156,7 @@
   .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
   .project { display: flex; flex-direction: column; overflow: hidden; transition: border-color .2s; }
   .project:hover { border-color: var(--line-strong); }
+  .project:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .win-bar { display: flex; align-items: center; gap: 7px; padding: 10px 14px; border-bottom: 1px solid var(--line); background: var(--panel-2); font-family: var(--mono); font-size: 12px; color: var(--dim); }
   .win-bar i { width: 10px; height: 10px; border-radius: 50%; background: #1c2a44; }
   .win-bar i:first-child { background: #f07178; } .win-bar i:nth-child(2) { background: var(--amber); } .win-bar i:nth-child(3) { background: #3ddc84; }
@@ -310,6 +312,10 @@
 <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol>
 <symbol id="i-bug" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20v-9" /> <path d="M14 7a4 4 0 0 1 4 4v3a6 6 0 0 1-12 0v-3a4 4 0 0 1 4-4z" /> <path d="M14.12 3.88 16 2" /> <path d="M21 21a4 4 0 0 0-3.81-4" /> <path d="M21 5a4 4 0 0 1-3.55 3.97" /> <path d="M22 13h-4" /> <path d="M3 21a4 4 0 0 1 3.81-4" /> <path d="M3 5a4 4 0 0 0 3.55 3.97" /> <path d="M6 13H2" /> <path d="m8 2 1.88 1.88" /> <path d="M9 7.13V6a3 3 0 1 1 6 0v1.13" /></symbol>
 <symbol id="i-server" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" /> <rect width="20" height="8" x="2" y="14" rx="2" ry="2" /> <line x1="6" x2="6.01" y1="6" y2="6" /> <line x1="6" x2="6.01" y1="18" y2="18" /></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" /></symbol>
+<symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /> <circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.268 21a2 2 0 0 0 3.464 0" /> <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></symbol>
+<symbol id="i-audit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="m9 14 2 2 4-4" /></symbol>
 <symbol id="i-crosshair" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <line x1="22" x2="18" y1="12" y2="12" /> <line x1="6" x2="2" y1="12" y2="12" /> <line x1="12" x2="12" y1="6" y2="2" /> <line x1="12" x2="12" y1="22" y2="18" /></symbol>
 </svg>
 
@@ -358,7 +364,7 @@
       <div class="metrics-grid frame">
         <div class="metric"><p class="v">06</p><p class="l">VMs in my SOC home lab</p></div>
         <div class="metric"><p class="v">10+</p><p class="l">Security &amp; systems tools</p></div>
-        <div class="metric"><p class="v">04</p><p class="l">Lab projects on GitHub</p></div>
+        <div class="metric"><p class="v">05</p><p class="l">Lab projects on GitHub</p></div>
         <div class="metric"><p class="v">45h</p><p class="l">TryHackMe Cyber Security 101</p></div>
       </div>
     </div>
@@ -469,6 +475,32 @@
             <a class="link" href="https://github.com/Ayushkumar-Patel/nessus-vulnerability-assessment-lab" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg> view on github <svg class="i"><use href="#i-arrow"/></svg></a>
           </div>
         </article>
+        <article class="project frame">
+          <div class="win-bar"><i></i><i></i><i></i><span>aws-infrastructure-security-lab/README.md</span></div>
+          <pre class="topo"><span class="c"># AWS us-east-2 · Debian EC2 instance</span>
+[My IP <span class="ip">/32</span>] ──SSH key──▶ [EC2 · Debian]
+   IAM role ─▶ CloudWatch ─▶ SNS email alert
+<span class="c"># harden → monitor → scan → audit</span></pre>
+          <div class="project-body">
+            <div class="chips">
+              <span class="chip"><svg class="i"><use href="#i-cloud"/></svg>AWS EC2</span>
+              <span class="chip"><svg class="i"><use href="#i-key"/></svg>IAM</span>
+              <span class="chip"><svg class="i"><use href="#i-bell"/></svg>CloudWatch</span>
+              <span class="chip"><svg class="i"><use href="#i-openvas"/></svg>Amazon Inspector</span>
+              <span class="chip"><svg class="i"><use href="#i-audit"/></svg>Lynis</span>
+              <span class="chip"><svg class="i"><use href="#i-terminal"/></svg>PuTTY</span>
+            </div>
+            <h3>Infrastructure Security Lab: AWS EC2 Hardening</h3>
+            <p>A Debian server on AWS EC2, hardened, monitored and audited with AWS and Linux security tools.</p>
+            <ul>
+              <li><b>Access:</b> Disabled root and password SSH logins and limited the Security Group to my IP</li>
+              <li><b>IAM:</b> Built a least-privilege role scoped to the logs and metrics the server needs</li>
+              <li><b>Monitoring:</b> Sent SSH logs to CloudWatch with an email alarm on repeated failed logins</li>
+              <li><b>Audit:</b> Scanned and patched with Amazon Inspector, then checked hardening with Lynis and a CIS scan</li>
+            </ul>
+            <a class="link" href="https://github.com/Ayushkumar-Patel/aws-infrastructure-security-lab" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg> view on github <svg class="i"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -488,6 +520,7 @@
             <li><svg class="i"><use href="#i-suricata"/></svg>Suricata IDS</li>
             <li><svg class="i"><use href="#i-sysmon"/></svg>Sysmon</li>
             <li><svg class="i"><use href="#i-zeek"/></svg>Zeek</li>
+            <li><svg class="i"><use href="#i-bell"/></svg>AWS CloudWatch</li>
           </ul></article>
         <article class="cap frame"><h3><span class="n">02</span> Offensive &amp; Vulnerability</h3>
           <ul>
@@ -499,6 +532,8 @@
             <li><svg class="i"><use href="#i-sqlmap"/></svg>SQLmap</li>
             <li><svg class="i"><use href="#i-dvwa"/></svg>DVWA</li>
             <li><svg class="i"><use href="#i-target"/></svg>Metasploitable 2</li>
+            <li><svg class="i"><use href="#i-openvas"/></svg>Amazon Inspector</li>
+            <li><svg class="i"><use href="#i-audit"/></svg>Lynis</li>
           </ul></article>
         <article class="cap frame"><h3><span class="n">03</span> Networking</h3>
           <ul>
@@ -516,6 +551,9 @@
             <li><svg class="i"><use href="#i-docker"/></svg>Docker</li>
             <li><svg class="i"><use href="#i-mariadb"/></svg>MariaDB</li>
             <li><svg class="i"><use href="#i-jira"/></svg>Jira Service Management</li>
+            <li><svg class="i"><use href="#i-cloud"/></svg>AWS EC2</li>
+            <li><svg class="i"><use href="#i-key"/></svg>AWS IAM</li>
+            <li><svg class="i"><use href="#i-terminal"/></svg>PuTTY</li>
           </ul></article>
       </div>
     </div>
@@ -531,11 +569,11 @@
       </div>
       <div class="steps">
         <div class="step frame"><div class="ico"><svg class="i"><use href="#i-server"/></svg></div>
-          <div><h3><span>01</span> Build</h3><p class="meta">VMware · Docker · Ubuntu · Windows 11 · Packet Tracer</p><p>Stand up isolated networks, endpoints and servers.</p></div></div>
+          <div><h3><span>01</span> Build</h3><p class="meta">VMware · AWS EC2 · Docker · Ubuntu · Windows 11 · Packet Tracer</p><p>Stand up isolated networks, endpoints and servers.</p></div></div>
         <div class="step frame"><div class="ico"><svg class="i"><use href="#i-bug"/></svg></div>
           <div><h3><span>02</span> Attack</h3><p class="meta">Kali · Nmap · Nessus · SQLmap · OpenVAS</p><p>Generate real activity: scans, brute-force, SQL injection and vulnerability checks.</p></div></div>
         <div class="step frame"><div class="ico"><svg class="i"><use href="#i-eye"/></svg></div>
-          <div><h3><span>03</span> Detect</h3><p class="meta">Splunk · Wazuh · Suricata · Sysmon · Zeek</p><p>Collect logs and alerts, then trace each step of the attack.</p></div></div>
+          <div><h3><span>03</span> Detect</h3><p class="meta">Splunk · Wazuh · Suricata · Sysmon · Zeek · CloudWatch</p><p>Collect logs and alerts, then trace each step of the attack.</p></div></div>
         <div class="step frame"><div class="ico"><svg class="i"><use href="#i-file"/></svg></div>
           <div><h3><span>04</span> Document</h3><p class="meta">GitHub</p><p>Write it up with the evidence so the work can be checked.</p></div></div>
       </div>
