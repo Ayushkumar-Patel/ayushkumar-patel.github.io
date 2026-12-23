@@ -456,6 +456,30 @@
           </div>
         </article>
         <article class="project frame">
+          <div class="win-bar"><i></i><i></i><i></i><span>owasp-juice-shop-pentest-lab/README.md</span></div>
+          <pre class="topo"><span class="c"># single-host lab · Docker container</span>
+[Kali + Burp Suite] ──▶ [OWASP Juice Shop :3000]
+<span class="c"># recon → exploit → document → remediate</span></pre>
+          <div class="project-body">
+            <div class="chips">
+              <span class="chip"><svg class="i"><use href="#i-kali"/></svg>Kali</span>
+              <span class="chip"><svg class="i"><use href="#i-target"/></svg>Burp Suite</span>
+              <span class="chip"><svg class="i"><use href="#i-docker"/></svg>Docker</span>
+              <span class="chip"><svg class="i"><use href="#i-sqlmap"/></svg>OWASP Top 10</span>
+              <span class="chip"><svg class="i"><use href="#i-vmware"/></svg>VMware</span>
+            </div>
+            <h3>OWASP Juice Shop: Web App Penetration Test</h3>
+            <p>A hands-on pentest of OWASP Juice Shop, exploiting six vulnerabilities end to end with Burp Suite and documenting each with impact and fixes.</p>
+            <ul>
+              <li>Exploited <b>SQL injection</b>, <b>DOM XSS</b>, broken auth and <b>IDOR</b></li>
+              <li>Dumped password hashes via UNION SQLi and cracked weak MD5</li>
+              <li>Forged an unsigned JWT (<b>alg:none</b>) to impersonate a user</li>
+              <li>Wrote a full report mapping each finding to its OWASP category and remediation</li>
+            </ul>
+            <a class="link" href="https://github.com/Ayushkumar-Patel/owasp-juice-shop-pentest-lab" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg> view on github <svg class="i"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="project frame">
           <div class="win-bar"><i></i><i></i><i></i><span>nessus-vulnerability-assessment-lab/README.md</span></div>
           <pre class="topo"><span class="c"># host-only network · no internet access</span>
 [Kali + Nmap] ──▶ [Metasploitable 2] ◀── [Nessus]
@@ -762,4 +786,5 @@
 </script>
 </body>
 </html>
+ 
  
