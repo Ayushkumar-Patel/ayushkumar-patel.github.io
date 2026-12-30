@@ -368,7 +368,7 @@
       <div class="metrics-grid frame">
         <div class="metric"><p class="v">06</p><p class="l">VMs in my SOC home lab</p></div>
         <div class="metric"><p class="v">10+</p><p class="l">Security &amp; systems tools</p></div>
-        <div class="metric"><p class="v">07</p><p class="l">Lab projects on GitHub</p></div>
+        <div class="metric"><p class="v">08</p><p class="l">Lab projects on GitHub</p></div>
         <div class="metric"><p class="v">06</p><p class="l">OWASP Top 10 exploited</p></div>
       </div>
     </div>
@@ -555,6 +555,33 @@
             <a class="link" href="https://github.com/Ayushkumar-Patel/network-security-lab" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg> view on github <svg class="i"><use href="#i-arrow"/></svg></a>
           </div>
         </article>
+        <article class="project frame">
+          <div class="win-bar"><i></i><i></i><i></i><span>wazuh-siem-threat-detection-lab/README.md</span></div>
+          <pre class="topo"><span class="c"># VMware NAT · 5 VMs · Wazuh agents on both victims</span>
+[Kali <span class="ip">.133</span> · Parrot <span class="ip">.144</span>] ──▶ [Ubuntu <span class="ip">.139</span> · Win11 <span class="ip">.140</span>]
+                               └─ logs ─▶ [Wazuh <span class="ip">.141</span>]
+<span class="c"># attack → detect → investigate → respond</span></pre>
+          <div class="project-body">
+            <div class="chips">
+              <span class="chip"><svg class="i"><use href="#i-wazuh"/></svg>Wazuh 5.0</span>
+              <span class="chip"><svg class="i"><use href="#i-kali"/></svg>Kali</span>
+              <span class="chip"><svg class="i"><use href="#i-terminal"/></svg>Parrot OS</span>
+              <span class="chip"><svg class="i"><use href="#i-key"/></svg>Hydra</span>
+              <span class="chip"><svg class="i"><use href="#i-bug"/></svg>NetExec</span>
+              <span class="chip"><svg class="i"><use href="#i-nmap"/></svg>Nmap</span>
+              <span class="chip"><svg class="i"><use href="#i-crosshair"/></svg>MITRE ATT&amp;CK</span>
+            </div>
+            <h3>Threat Hunting &amp; Incident Response with SIEM: Wazuh 5.0</h3>
+            <p>A five-VM lab where Wazuh monitors Ubuntu and Windows 11 endpoints while I attack them from Kali and Parrot OS. The repo includes the full report, incident response playbook, raw findings and 15 screenshots.</p>
+            <ul>
+              <li><b>Attacks:</b> Simulated six scenarios, including SSH and SMB brute force, rogue admin accounts, a SUID root shell and an Nmap scan</li>
+              <li><b>Detection:</b> Confirmed Wazuh findings for all six and mapped each one to MITRE ATT&amp;CK</li>
+              <li><b>Custom rule:</b> Wrote a decoder and rule that flag SUID files in user-writable folders as high severity</li>
+              <li><b>Response:</b> Wrote a NIST SP 800-61 based playbook with remediation steps for each attack</li>
+            </ul>
+            <a class="link" href="https://github.com/Ayushkumar-Patel/wazuh-siem-threat-detection-lab" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg> view on github <svg class="i"><use href="#i-arrow"/></svg></a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -581,6 +608,7 @@
         <article class="cap frame"><h3><span class="n">02</span> Offensive &amp; Vulnerability</h3>
           <ul>
             <li><svg class="i"><use href="#i-kali"/></svg>Kali Linux</li>
+            <li><svg class="i"><use href="#i-terminal"/></svg>Parrot OS</li>
             <li><svg class="i"><use href="#i-nmap"/></svg>Nmap</li>
             <li><svg class="i"><use href="#i-nessus"/></svg>Nessus Essentials</li>
             <li><svg class="i"><use href="#i-openvas"/></svg>Greenbone OpenVAS</li>
@@ -592,6 +620,7 @@
             <li><svg class="i"><use href="#i-key"/></svg>CrackStation</li>
             <li><svg class="i"><use href="#i-bug"/></svg>Metasploit</li>
             <li><svg class="i"><use href="#i-key"/></svg>Hydra</li>
+            <li><svg class="i"><use href="#i-bug"/></svg>NetExec</li>
             <li><svg class="i"><use href="#i-target"/></svg>Metasploitable 2</li>
             <li><svg class="i"><use href="#i-openvas"/></svg>Amazon Inspector</li>
             <li><svg class="i"><use href="#i-audit"/></svg>Lynis</li>
@@ -789,5 +818,6 @@
 </script>
 </body>
 </html>
+ 
  
  
